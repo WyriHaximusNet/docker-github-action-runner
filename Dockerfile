@@ -3,7 +3,7 @@
 FROM ghcr.io/actions/actions-runner:latest
 
 # Make sure default installed node available for use
-ENV PATH="/home/runner/externals/node20/bin/:$PATH"
+ENV PATH="/home/runner/externals/node24/bin/:$PATH"
 
 # hadolint ignore=DL3066
 USER root

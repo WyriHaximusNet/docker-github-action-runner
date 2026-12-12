@@ -16,4 +16,4 @@ Also includes the following tools:
 * kubectl
 * OSS Serverless
 
-Unlocks node v20 that is already available in the image
+Unlocks node v24 that is already available in the image
