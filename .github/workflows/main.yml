@@ -14,7 +14,7 @@ jobs:
     steps:
       - id: supported-platform-matrix
         name: Generate platform
-        uses: WyriHaximus/github-action-oci-image-supported-platforms@v1.0.0
+        uses: WyriHaximus/github-action-oci-image-supported-platforms@e85320eed654eed6c3db49c00f866f53c08663a6 # v1.0.0
   lint-dockerfile:
     name: Lint Dockerfile
     runs-on: ubuntu-latest
